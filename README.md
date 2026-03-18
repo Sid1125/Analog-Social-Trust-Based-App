@@ -33,3 +33,8 @@ DATABASE_URL=sqlite:///./analog.db
 ## API docs
 - Swagger UI: `http://127.0.0.1:8000/docs`
 - ReDoc: `http://127.0.0.1:8000/redoc`
+
+## Run tests
+```bash
+.venv314\Scripts\python.exe -m unittest discover -s tests -v
+```
